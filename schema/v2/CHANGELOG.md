@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0-beta.7](https://github.com/agentclientprotocol/agent-client-protocol/compare/schema-v2.0.0-beta.6...schema-v2.0.0-beta.7) - 2026-12-10
+
+### Other
+
+- *(unstable)* describe session/fork on its own draft page ([#3100](https://github.com/agentclientprotocol/agent-client-protocol/pull/3100))
+
 ## [2.0.0-beta.6](https://github.com/agentclientprotocol/agent-client-protocol/compare/schema-v2.0.0-beta.5...schema-v2.0.0-beta.6) - 2026-12-09
 
 ### Added

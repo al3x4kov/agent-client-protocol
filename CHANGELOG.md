@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.24.1](https://github.com/agentclientprotocol/agent-client-protocol/compare/v1.24.0...v1.24.1) - 2026-12-10
+
+### Other
+
+- *(unstable)* describe session/fork on its own draft page ([#3100](https://github.com/agentclientprotocol/agent-client-protocol/pull/3100))
+
 ## [1.24.0](https://github.com/agentclientprotocol/agent-client-protocol/compare/v1.23.1...v1.24.0) - 2026-12-09
 
 ### Added
